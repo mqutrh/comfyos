@@ -7,7 +7,8 @@ function renderSidebar(currentPath, navigateCallback) {
     { id: 'employees', icon: 'ri-group-line', label: 'Nhân sự (HR Core)' },
     { id: 'checkin', icon: 'ri-map-pin-line', label: 'Chấm công (GPS)' },
     { id: 'payroll', icon: 'ri-money-dollar-circle-line', label: 'Tính lương C&B' },
-    { id: 'culture', icon: 'ri-heart-3-line', label: 'Hồi hải mã' }
+    { id: 'culture', icon: 'ri-heart-3-line', label: 'Đào tạo & Hồi hải mã' },
+    { id: 'operations', icon: 'ri-tools-line', label: 'Vận hành & Tài chính' }
   ];
 
   sidebar.innerHTML = `

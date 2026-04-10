@@ -47,6 +47,18 @@ class App {
         this.pageTitle.textContent = 'Chấm công (GPS) & C&B';
         renderCheckin(this.viewContainer);
         break;
+      case 'payroll':
+        this.pageTitle.textContent = 'Bảng lương chi tiết (C&B Tâm điểm)';
+        renderPayroll(this.viewContainer);
+        break;
+      case 'culture':
+        this.pageTitle.textContent = 'Đào tạo (L&D) & Hồi hải mã';
+        renderCulture(this.viewContainer);
+        break;
+      case 'operations':
+        this.pageTitle.textContent = 'Quản lý Vận hành & Chứng từ';
+        renderOperations(this.viewContainer);
+        break;
       default:
         this.pageTitle.textContent = 'Đang phát triển...';
         this.viewContainer.innerHTML = `
