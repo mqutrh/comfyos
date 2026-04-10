@@ -1,0 +1,81 @@
+:root {
+  /* Comfy Tones - Coffee & Cream */
+  --c-dark-roast: #2c1a12;
+  --c-medium-roast: #5d4037;
+  --c-caramel: #b08968;
+  --c-cream: #ede0d4;
+  --c-milk: #fdfbf7;
+  
+  /* System Colors */
+  --c-text-main: #333333;
+  --c-text-muted: #71717a;
+  --c-bg-app: #f9f8f6;
+  --c-white-glass: rgba(255, 255, 255, 0.85);
+  
+  /* Status Colors */
+  --c-success: #10b981;
+  --c-warning: #f59e0b;
+  --c-danger: #ef4444;
+  
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Utilities */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.02);
+  --shadow-md: 0 8px 16px rgba(44, 26, 18, 0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--c-bg-app);
+  color: var(--c-text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  color: var(--c-dark-roast);
+  font-weight: 600;
+}
+
+p {
+  color: var(--c-text-muted);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: var(--c-white-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Micro animations */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}

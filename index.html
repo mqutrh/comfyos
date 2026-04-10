@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comfy OS - Hệ thống Hành chính Nhân sự</title>
+  
+  <!-- Fonts: Inter & Outfit cho vẻ đẹp tinh tế -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Core Styles -->
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/layout.css">
+  <link rel="stylesheet" href="./styles/components.css">
+</head>
+<body>
+  <div id="app" class="app-container">
+    <!-- Sidebar Component (Injected by JS) -->
+    <nav id="sidebar" class="sidebar dark-theme"></nav>
+    
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <h1 id="page-title">Tổng quan (Dashboard)</h1>
+        </div>
+        <div class="top-bar-right">
+          <div class="user-profile">
+            <div class="avatar"><img src="https://ui-avatars.com/api/?name=Aurora&background=D6CCC2&color=7F5539" alt="Aurora"></div>
+            <div class="user-info">
+              <span class="user-name">Aurora</span>
+              <span class="user-role">Trưởng Bộ phận HR</span>
+            </div>
+          </div>
+        </div>
+      </header>
+      
+      <!-- Content View (Injected by JS) -->
+      <section id="view-container" class="view-container">
+        <!-- Dashboard / Pages will render here -->
+      </section>
+    </main>
+  </div>
+
+  <!-- Entry Scripts -->
+  <script src="./data/mockHR.js"></script>
+  <script src="./components/Sidebar.js"></script>
+  <script src="./pages/Dashboard.js"></script>
+  <script src="./pages/Employees.js"></script>
+  <script src="./pages/Checkin.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
